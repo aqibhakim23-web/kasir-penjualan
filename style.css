@@ -1,0 +1,100 @@
+body {
+    background: #fbeec1;
+    font-family: 'Courier New', Courier, monospace;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    color: #2e2e2e;
+    text-shadow: 2px 2px 0 #e2b964;
+    letter-spacing: 2px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fffbe6;
+    border: 3px solid #e2b964;
+    box-shadow: 0 0 20px #e2b964;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 24px;
+    background: #fff;
+    font-size: 16px;
+}
+
+th, td {
+    border: 2px solid #e2b964;
+    padding: 10px 14px;
+    text-align: left;
+}
+
+th {
+    background: #e2b964;
+    color: #2e2e2e;
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    font-size: 18px;
+}
+
+tr:nth-child(even) {
+    background: #fbeec1;
+}
+
+input[type="text"], input[type="number"], input[type="password"], select {
+    font-family: 'Courier New', Courier, monospace;
+    padding: 8px;
+    border: 2px solid #e2b964;
+    border-radius: 6px;
+    background: #fffbe6;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+button, input[type="submit"] {
+    background: #e2b964;
+    color: #2e2e2e;
+    border: 2px solid #2e2e2e;
+    border-radius: 6px;
+    padding: 8px 18px;
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 8px;
+    box-shadow: 2px 2px 0 #fffbe6;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: #fffbe6;
+    color: #e2b964;
+    border-color: #e2b964;
+}
+
+a {
+    color: #2e2e2e;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #e2b964;
+    background: #2e2e2e;
+    text-decoration: none;
+}
+
+.search-bar {
+    width: 250px;
+    padding: 8px;
+    border: 2px solid #e2b964;
+    border-radius: 6px;
+    background: #fffbe6;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+}
